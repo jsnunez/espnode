@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 24px;
+}
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+/* Estado de dispositivos */
+.device-status {
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 24px;
+  border-left: 4px solid #007bff;
+}
+
+.device-status h2 {
+  margin: 0 0 12px 0;
+  color: #495057;
+  font-size: 18px;
+}
+
+.device-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: white;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  border: 1px solid #dee2e6;
+}
+
+.device-name {
+  font-weight: bold;
+  color: #495057;
+  flex: 1;
+}
+
+.device-status-indicator {
+  font-size: 20px;
+  margin: 0 8px;
+}
+
+.device-status-indicator.conectado {
+  color: #28a745;
+}
+
+.device-status-indicator.desconectado {
+  color: #dc3545;
+}
+
+.device-status-indicator.unknown {
+  color: #6c757d;
+}
+
+.device-info {
+  font-size: 12px;
+  color: #6c757d;
+  flex: 2;
+}
+
+.cronometro-status {
+  display: flex;
+  align-items: center;
+  margin-left: 12px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.cronometro-status.corriendo {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.cronometro-status.pausado {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+.cronometro-status.parado {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Sección de datos */
+.data-section {
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+th {
+  background: #e9ecef;
+}

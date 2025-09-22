@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vueltas ESP8266</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Vueltas ESP8266</h1>
+    
+    <!-- Estado de dispositivos -->
+    <div class="device-status">
+      <h2>Estado de Dispositivos</h2>
+      <div id="dispositivos-container">
+        <div class="device-item">
+          <span class="device-name">Cargando...</span>
+          <span class="device-status-indicator unknown">●</span>
+          <span class="device-info">Verificando conexión...</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Filtros y datos -->
+    <div class="data-section">
+      <label for="serie-select">Selecciona serie:</label>
+      <select id="serie-select"></select>
+      <label for="fecha-select">Selecciona fecha:</label>
+      <select id="fecha-select"></select>
+      <canvas id="grafica" width="600" height="300" style="margin-bottom:20px;"></canvas>
+      <table id="vueltas-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Vuelta</th>
+            <th>Tiempo Total (ms)</th>
+            <th>Tiempo Vuelta (ms)</th>
+            <th>Fecha</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
